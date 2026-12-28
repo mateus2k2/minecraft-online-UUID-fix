@@ -16,8 +16,9 @@ This mod intercepts UUID assignment at login and fetches the real UUID from the 
 
 ## Requirements
 
-- Minecraft **1.21.11**
-- Fabric Loader **0.18.2+**
+- Minecraft **26.4.1**
+- Fabric Loader **0.20.1+**
+- Java **25+**
 - Server-side only — does not need to be installed on clients
 
 ---
@@ -39,11 +40,11 @@ UUID lookups are cached to `config/online-uuid-fix/uuid-cache.json` so the Mojan
 
 ## Building from source
 
-Requirements: JDK 21 ([Eclipse Adoptium](https://adoptium.net) — install the **JDK**, not JRE)
+Requirements: JDK 25 ([Eclipse Adoptium](https://adoptium.net) — install the **JDK**, not JRE)
 
 ```powershell
 # Windows — set JDK if you have both JDK and JRE installed
-$env:JAVA_HOME = "C:\Program Files\Eclipse Adoptium\jdk-21.0.10.7-hotspot"
+$env:JAVA_HOME = "C:\Program Files\Eclipse Adoptium\jdk-25-hotspot"
 
 ./gradlew build
 ```
